@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVG Assets · Examples</title>
+  <style>
+    :root {
+      --ink: #20201e;
+      --muted: #6f6b62;
+      --paper: #ffffff;
+      --warm: #faf9f7;
+      --line: #e8e5df;
+      --accent: #d65332;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--warm);
+      color: var(--ink);
+      font-family: Inter, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 1080px; margin: 0 auto; padding: 56px 24px 80px; }
+    h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -.03em; }
+    h2 { margin: 48px 0 10px; font-size: 22px; letter-spacing: -.02em; }
+    h3 { margin: 28px 0 10px; font-size: 15px; }
+    p { margin: 0 0 14px; color: var(--muted); max-width: 760px; }
+    a { color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.dark { background: #20201e; border-color: #20201e; color: #fff; }
+    .card.dark figcaption { color: #b9b5ac; }
+    .card img { max-width: 100%; max-height: 96px; align-self: flex-start; }
+    .card .small { height: 26px; }
+    .card .tiny { height: 16px; }
+    .card .mid { height: 52px; }
+    .card .word { height: 24px; }
+    figcaption { margin-top: 14px; font-size: 12px; color: var(--muted); }
+    figure { margin: 0; }
+    .ladder { display: flex; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+    .ladder figure { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .ladder img { display: block; }
+    .ladder span { font-size: 11px; color: var(--muted); }
+    .note { padding: 14px 16px; border-left: 3px solid var(--accent); background: #fff; border-radius: 0 10px 10px 0; }
+    code { background: #f1efe9; padding: 2px 6px; border-radius: 5px; font-size: .9em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SVG Assets · Examples</h1>
+  <p>真实尺寸比大图更能说明问题。下面每个资产都按它在页面里的目标尺寸展示；深色卡片用于检查反白。</p>
+
+  <h2>示例品牌 · 2026-12-07</h2>
+  <p>一套虚构的示例品牌，用来展示主标、字标和吉祥物在真实尺寸下的状态。示例资产仅用于展示，不在 MIT 授权范围内。</p>
+  <div class="grid">
+    <figure class="card">
+      <img class="mid" src="sample/paperclip-b-mark.svg" alt="单线主标">
+      <figcaption>主标 · 52px 预览<br>26px 顶栏 / 21px 侧栏</figcaption>
+    </figure>
+    <figure class="card dark">
+      <img class="mid" src="sample/paperclip-b-avatar.svg" alt="头像标志">
+      <figcaption>头像 · 深色圆角底<br>16–32px 使用</figcaption>
+    </figure>
+    <figure class="card">
+      <img class="word" src="sample/sample-wordmark.svg" alt="示例字标">
+      <figcaption>字标 · 已转曲<br>19.5px 顶栏 / 14px 侧栏</figcaption>
+    </figure>
+    <figure class="card">
+      <img class="mid" src="sample/mascot.svg" alt="吉祥物常态">
+      <figcaption>吉祥物 · 常态<br>52px 节点</figcaption>
+    </figure>
+    <figure class="card">
+      <img class="small" src="sample/mascot-24.svg" alt="吉祥物 24px">
+      <figcaption>吉祥物 · 24px 光学版<br>省略眉毛、瞳孔、手臂</figcaption>
+    </figure>
+    <figure class="card">
+      <img class="mid" src="sample/mascot-work.svg" alt="吉祥物挠头">
+      <figcaption>吉祥物 · 挠头<br>单臂 + 前后遮挡</figcaption>
+    </figure>
+  </div>
+
+  <h3>尺寸阶梯</h3>
+  <div class="ladder">
+    <figure><img src="sample/paperclip-b-mark.svg" style="height:16px" alt="主标 16px"><span>16px</span></figure>
+    <figure><img src="sample/paperclip-b-mark.svg" style="height:24px" alt="主标 24px"><span>24px</span></figure>
+    <figure><img src="sample/paperclip-b-mark.svg" style="height:32px" alt="主标 32px"><span>32px</span></figure>
+    <figure><img src="sample/paperclip-b-mark.svg" style="height:52px" alt="主标 52px"><span>52px</span></figure>
+    <figure><img src="sample/mascot-24.svg" style="height:24px" alt="吉祥物 24px"><span>吉祥物 24px</span></figure>
+    <figure><img src="sample/mascot.svg" style="height:52px" alt="吉祥物 52px"><span>吉祥物 52px</span></figure>
+  </div>
+  <p class="note">16px 的线稿主标不要直接用细线母版；实际页面使用右侧的加粗头像版。24px 吉祥物使用独立简化版。</p>
+
+  <h2>第三方平台图标</h2>
+  <p>24 个平台图标没有作为 SVG 打包。它们是第三方商标；这里保留生成清单和官方 512px 图标矢量化脚本。</p>
+  <p class="note">统一外框是 64×64 画布、22% 圆角、24/28px 显示；内部构图和配色保持官方原样，不强行单色化。</p>
+
+  <h2>中性 Tile</h2>
+  <p>用合成图标跑生成脚本得到的示例，不含第三方商标。</p>
+  <div class="ladder">
+    <figure><img src="neutral/neutral-tile.svg" style="width:24px" alt="中性图标 24px"><span>24px</span></figure>
+    <figure><img src="neutral/neutral-tile.svg" style="width:28px" alt="中性图标 28px"><span>28px</span></figure>
+    <figure><img src="neutral/neutral-tile.svg" style="width:64px" alt="中性图标 64px"><span>64px</span></figure>
+  </div>
+
+  <h2>运行</h2>
+  <p>在仓库根目录执行 <code>python3 -m http.server 8080</code>，打开 <code>http://localhost:8080/examples/</code>。</p>
+</main>
+</body>
+</html>

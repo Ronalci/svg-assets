@@ -1,0 +1,37 @@
+{
+  "note": "Third-party icons are not bundled. Search the App Store, verify the trackName, then generate a 64x64 tile. Trademarks remain with their owners.",
+  "generated_at": "2026-12-07",
+  "source": "App Store artworkUrl512",
+  "tile": {
+    "viewBox": "0 0 64 64",
+    "radius": 14.2,
+    "display_sizes": ["24px", "28px"],
+    "hairline": "#201f1b at 14% opacity, 1.1px"
+  },
+  "icons": [
+    { "slug": "outlook", "name": "Microsoft Outlook", "query": "Microsoft Outlook", "country": "us", "group": "email" },
+    { "slug": "gmail", "name": "Gmail", "query": "Gmail", "country": "us", "group": "email" },
+    { "slug": "yahoo", "name": "Yahoo Mail", "query": "Yahoo Mail", "country": "us", "group": "email" },
+    { "slug": "feishu", "name": "飞书", "query": "飞书", "country": "cn", "group": "chat" },
+    { "slug": "wecom", "name": "企业微信", "query": "企业微信", "country": "cn", "group": "chat" },
+    { "slug": "slack", "name": "Slack", "query": "Slack", "country": "us", "group": "chat" },
+    { "slug": "dingtalk", "name": "钉钉", "query": "钉钉", "country": "cn", "group": "more" },
+    { "slug": "reuters", "name": "Reuters", "query": "Reuters", "country": "us", "group": "news" },
+    { "slug": "bloomberg", "name": "Bloomberg", "query": "Bloomberg", "country": "us", "group": "news" },
+    { "slug": "cninfo", "name": "巨潮资讯", "query": "巨潮资讯", "country": "cn", "group": "news" },
+    { "slug": "linkedin", "name": "LinkedIn", "query": "LinkedIn", "country": "us", "group": "social" },
+    { "slug": "x", "name": "X", "query": "X", "country": "us", "group": "social" },
+    { "slug": "weibo", "name": "微博", "query": "微博", "country": "cn", "group": "social" },
+    { "slug": "proton", "name": "Proton Mail", "query": "Proton Mail", "country": "us", "group": "more" },
+    { "slug": "wind", "name": "Wind", "query": "Wind", "country": "cn", "group": "more" },
+    { "slug": "ths", "name": "同花顺", "query": "同花顺", "country": "cn", "group": "more" },
+    { "slug": "tianyancha", "name": "天眼查", "query": "天眼查", "country": "cn", "group": "more" },
+    { "slug": "facebook", "name": "Facebook", "query": "Facebook", "country": "us", "group": "more" },
+    { "slug": "discord", "name": "Discord", "query": "Discord", "country": "us", "group": "more" },
+    { "slug": "eastmoney", "name": "东方财富", "query": "东方财富", "country": "cn", "group": "more" },
+    { "slug": "qcc", "name": "企查查", "query": "企查查", "country": "cn", "group": "more" },
+    { "slug": "caixin", "name": "财新", "query": "财新", "country": "cn", "group": "more" },
+    { "slug": "tencent-exmail", "name": "腾讯企业邮箱", "query": "腾讯企业邮", "country": "cn", "group": "more" },
+    { "slug": "icloud", "name": "iCloud Mail", "query": "iCloud", "country": "us", "group": "more" }
+  ]
+}
